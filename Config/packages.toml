@@ -68,8 +68,8 @@ profiles = ["s20p-mt76", "jdcloud-re-cs-06", "s20p-mtk", "x86-64", "7dr7299-mt76
 mode = "whole"
 
 # 代理核心
-[honk]
-repository = "https://github.com/189160/luci-app-honk.git"
-branch = "main"
-profiles = ["s20p-mt76", "jdcloud-re-cs-06", "s20p-mtk", "x86-64", "7dr7299-mt76", "7dr7299-mtk"]
-mode = "honk"
+# [honk]
+# repository = "https://github.com/189160/luci-app-honk.git"
+# branch = "main"
+# profiles = ["s20p-mt76", "jdcloud-re-cs-06", "s20p-mtk", "x86-64", "7dr7299-mt76", "7dr7299-mtk"]
+# mode = "honk"
