@@ -7,8 +7,9 @@ on:
       profile:
         description: 编译机型
         type: choice
-        default: all
-        options: [all, xiaomi-be6500, tenda-be12-pro, s20p-mt76, s20p-mtk, jdcloud-re-cs-06, x86-64, 7dr7299-mt76, 7dr7299-mtk]
+        default: ''
+       #  options: [all, xiaomi-be6500, tenda-be12-pro, s20p-mt76, s20p-mtk, jdcloud-re-cs-06, x86-64, 7dr7299-mt76, 7dr7299-mtk]
+        options: ['', 7dr7299-mt76, 7dr7299-mtk, x86-64]
       source_commit:
         description: 可选上游完整提交 SHA（仅单机型）
         type: string
@@ -29,9 +30,9 @@ on:
         description: 只校验锁定源码、插件与 defconfig，不编译或发布
         type: boolean
         default: false
-  schedule:
+ #  schedule:
     # GitHub Actions schedules use UTC: 17:58 UTC is 01:58 in Beijing.
-    - cron: '58 17 * * *'
+    # - cron: '58 17 * * *'
 
 permissions:
   contents: read
